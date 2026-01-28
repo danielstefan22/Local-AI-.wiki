@@ -1,0 +1,1 @@
+Tired of having ChatGPT use my personal information for its training and decided to make my own AI assistant.
